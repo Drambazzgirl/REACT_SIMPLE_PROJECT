@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <style>
+        body {
+  font-family: Arial;
+  background-color: #f2f2f2;
+  text-align: center;
+  margin-top: 100px;
+}
+
+h2 {
+  color: #333;
+}
+
+input, select {
+  padding: 10px;
+  margin: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+#result {
+  margin-top: 20px;
+  color: #000;
+}
+    </style>
+</head>
+<body>
+    <h2>Calculator</h2>
+    <!-- Input1 -->
+    <input type="number" id="num1" placeholder="Enter The Number 1">
+
+    <!-- Input2 -->
+    <input type="number" id="num2" placeholder="Enter The Number 2">
+
+    <!-- Operator -->
+     <select name="Calculator" id="operator">
+        <option value="+">+</option>
+        <option value="-">-</option>
+        <option value="*">*</option>
+        <option value="/">/</option>
+     </select>
+
+     <!-- Button -->
+    <button onclick="calculate()">Calculate</button>
+
+    <!-- Result -->
+     <h3 id="result">result: </h3>
+
+    <!-- js connect -->
+     <script type="module" src="app.js"></script>
+
+
+
+</body>
+</html>
